@@ -1,0 +1,41 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Analisis1.MainPage"
+             Title="Números Pares"
+             BackgroundColor="#1A0B3D">
+
+    <ScrollView>
+        <StackLayout Padding="20" Spacing="25">
+
+            <!-- Título Principal -->
+            <Frame BackgroundColor="#FF3B77" 
+                   CornerRadius="30" 
+                   HasShadow="True"
+                   Padding="25">
+                <Label Text="🎯 NÚMEROS PARES 2-100 🎯" 
+                       FontSize="26" 
+                       FontAttributes="Bold"
+                       TextColor="White"
+                       HorizontalOptions="Center"/>
+            </Frame>
+
+
+            <!-- Container principal para números -->
+            <Frame BackgroundColor="#2D1B69" 
+                   CornerRadius="25" 
+                   HasShadow="True"
+                   Padding="20">
+
+                <StackLayout x:Name="NumerosContainer" 
+                           Spacing="15">
+                    <!-- Los números se generarán por código -->
+                </StackLayout>
+
+            </Frame>
+
+
+        </StackLayout>
+    </ScrollView>
+
+</ContentPage>
