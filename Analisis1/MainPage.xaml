@@ -19,6 +19,8 @@
                        TextColor="White"
                        HorizontalOptions="Center"/>
             </Frame>
+            
+           <!-- comentario y ya-->
 
 
             <!-- Container principal para números -->
